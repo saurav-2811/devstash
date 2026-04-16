@@ -233,6 +233,7 @@ model ItemTag {
 - Minimal, developer‑friendly UI
 - Syntax highlighting for code
 - Inspired by **Notion, Linear, Raycast**
+- Design Reference: `context/screenshots/dashboard-ui-main.png`, `context/screenshots/dashboard-ui-drawer.png`
 
 ### Layout
 
